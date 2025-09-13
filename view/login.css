@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f8dcb7;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.site-header {
+    width: 100%;
+    background: #6a4e42;
+    color: white;
+    text-align: center;
+    padding: 8px 0;
+    font-size: 10px;
+    font-weight: bold;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 350px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #6a4e42;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #6a4e42;
+    border: none;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #8a6b5b;
+}
+
+.error-text {
+    color: red;
+    font-size: 13px;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.link {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.link a {
+    color: #6a4e42;
+    text-decoration: none;
+}
+
+.link a:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 480px) {
+    .login-container {
+        width: 90%;
+        padding: 15px;
+    }
+
+    input,
+    button {
+        font-size: 13px;
+        padding: 9px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}

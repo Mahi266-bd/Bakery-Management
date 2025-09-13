@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f8dcb7;
+}
+
+header {
+    background: #5c4033;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sidebar {
+    width: 200px;
+    background: #fff;
+    position: fixed;
+    top: 60px;
+    bottom: 0;
+    padding: 10px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 12px;
+    border-bottom: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    background: #eee;
+}
+
+.content {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+.logout {
+    color: white;
+    text-decoration: none;
+}
