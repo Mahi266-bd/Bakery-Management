@@ -1,0 +1,227 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fed8b1; /* Light Orange */
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+/* Login page specific body styling */
+body.login-page {
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #6f4e37; /* Coffee */
+  color: white;
+  padding: 40px 25px;
+  height: 100vh;
+  position: fixed;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-direction: column;
+}
+
+.sidebar nav a {
+  text-decoration: none;
+  color: white;
+  display: block;
+  padding: 15px 20px;
+  border-radius: 5px;
+}
+
+.sidebar nav a:hover {
+  background-color: #a67b5b; /* Chamoisee */
+}
+
+.main-content {
+  margin-left: 290px; /* sidebar width + padding */
+  padding: 40px;
+  width: calc(100% - 330px);
+}
+
+.container {
+  width: 100%;
+  max-width: 1000px;
+  margin: auto;
+  background: #ecb176; /* Fawn */
+  padding: 50px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Login form specific styling */
+.login-container {
+  width: 400px;
+  height: 500px;
+  background: #ecb176; /* Fawn */
+  padding: 40px;
+  border-radius: 8px;
+  border: 1px solid #d99a6c; /* Subtle buff border */
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-container .form {
+  gap: 20px;
+  margin-bottom: 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.form h2 {
+  text-align: center;
+}
+
+.form input,
+.form select,
+.form button {
+  padding: 18px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+}
+
+.form button {
+  background-color: #6f4e37; /* Coffee - Dark */
+  color: #fed8b1; /* Light Orange - Light text */
+  cursor: pointer;
+  border: none;
+}
+
+.form button:hover {
+  background-color: #5a3d2b; /* Darker Coffee */
+}
+
+/* General button class for consistent styling */
+button,
+.btn {
+  background-color: #6f4e37; /* Coffee - Dark */
+  color: #fed8b1; /* Light Orange - Light text */
+  cursor: pointer;
+  border: none;
+  padding: 18px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+button:hover,
+.btn:hover {
+  background-color: #5a3d2b; /* Darker Coffee */
+}
+
+/* Inline forms for smaller buttons */
+.form-inline {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-inline button {
+  background-color: #6f4e37; /* Coffee - Dark */
+  color: #fed8b1; /* Light Orange - Light text */
+  cursor: pointer;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.form-inline button:hover {
+  background-color: #5a3d2b; /* Darker Coffee */
+}
+
+/* Action links styled as buttons */
+.action-links a {
+  display: inline-block;
+  background-color: #6f4e37; /* Coffee - Dark */
+  color: #fed8b1; /* Light Orange - Light text */
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-right: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.action-links a:hover {
+  background-color: #5a3d2b; /* Darker Coffee */
+}
+
+/* Different styling for destructive actions (Delete/Remove) */
+.action-links a[href*="delete"],
+.action-links a[href*="remove_staff"] {
+  background-color: #4a1a1a; /* Dark Maroon for Delete/Remove */
+}
+
+.action-links a[href*="delete"]:hover,
+.action-links a[href*="remove_staff"]:hover {
+  background-color: #3a1414; /* Even Darker Maroon */
+}
+
+.danger-btn {
+  background-color: #4a1a1a; /* Dark Maroon */
+  border-radius: 25px;
+  color: #fed8b1; /* Light Orange - Light text */
+  border: none;
+  padding: 18px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.danger-btn:hover {
+  background-color: #3a1414; /* Even Darker Maroon */
+}
+
+.error {
+  color: #800000; /* Maroon */
+  text-align: center;
+}
+
+.success {
+  color: #d99a6c; /* Buff */
+  text-align: center;
+}
+
+header {
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+}
+
+header h1 {
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #6f4e37; /* Coffee */
+}
